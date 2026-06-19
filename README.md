@@ -1,1 +1,1 @@
-# odin-recipes
+This project is about a website with recipes. First project to learn and understand HTML basics.
